@@ -10,14 +10,14 @@
     }
   },
   "Pornstar": {
-    "primary": true,
     "color": [
       "red"
     ],
     "recipe": {
       "Pornstar Mix Box": 1,
       "Caramel Syrup": 1
-    }
+    },
+    "primary": false
   },
   "Pina Colada": {
     "color": [
@@ -26,19 +26,10 @@
     "recipe": {
       "Rum Chata": 2,
       "Malibu": 1,
-      "Captain Morgan’s White": 1,
+      "Captain Morgan’s Spiced": 1,
       "Coconut Syrup": 1
-    }
-  },
-  "Sea You Later": {
-    "color": [
-      "blue"
-    ],
-    "recipe": {
-      "Gordon’s Pink": 3,
-      "Big Blue": 1,
-      "Passionfruit Syrup": 1
-    }
+    },
+    "primary": false
   },
   "Long Island": {
     "primary": true,
@@ -54,19 +45,17 @@
     }
   },
   "Zombie": {
-    "primary": true,
     "color": [
       "gray",
       "black"
     ],
     "recipe": {
       "Captain Morgan’s White": 1,
-      "Captain Morgan’s Spiced": 1,
-      "Gomme": 0.5
-    }
+      "Captain Morgan’s Dark": 1
+    },
+    "primary": true
   },
   "Sangria": {
-    "primary": true,
     "color": [
       "orange"
     ],
@@ -74,7 +63,8 @@
       "Elderflower Cordial": 1.4,
       "Nectarine Liqueur": 1,
       "Ketel One": 2
-    }
+    },
+    "primary": false
   },
   "Espresso Martini": {
     "primary": true,
@@ -127,19 +117,20 @@
       "black"
     ],
     "recipe": {
-      "Malibu Strawberry": 1,
+      "Captain Morgan's White": 1,
       "Fraise": 1
-    }
+    },
+    "primary": false
   },
   "Purple Disco Machine": {
-    "primary": true,
     "color": [
       "purple"
     ],
     "recipe": {
-      "Cherry Smirnoff": 3,
-      "Big Blue": 1
-    }
+      "Cherry Smirnoff": 1,
+      "Blue Curacao": 1
+    },
+    "primary": false
   },
   "Hot Honey Margarita": {
     "color": [
@@ -178,9 +169,11 @@
       "red"
     ],
     "recipe": {
-      "Vanilla Smirnoff": 1,
-      "Fraise": 1
-    }
+      "Vanilla Smirnoff": 2,
+      "Fraise": 2,
+      "Sugar Syrup": 1
+    },
+    "primary": false
   },
   "Great Godfather": {
     "color": [
@@ -203,5 +196,82 @@
       "Grenadine": 1,
       "Passionfruit Syrup": 1
     }
+  },
+  "Pink Pony Club": {
+    "color": [
+      "Pink"
+    ],
+    "recipe": {
+      "Reyka Vodka": 1,
+      "Coconut Syrup": 1
+    },
+    "primary": true
+  },
+  "Harvey Wallbanger": {
+    "color": [
+      "Orange"
+    ],
+    "recipe": {
+      "Southern Comfort": 1,
+      "Sailor Jerry": 1,
+      "Liquor 43": 2
+    },
+    "primary": true
+  },
+  "Miami Peach": {
+    "color": [
+      "Yellow",
+      "Orange"
+    ],
+    "recipe": {
+      "Smirnoff Peach": 1,
+      "Liquor 43": 1
+    },
+    "primary": true
+  },
+  "Lychee Limoncello Highball": {
+    "color": [
+      "Yellow",
+      "Green"
+    ],
+    "recipe": {
+      "Hendricks Another Gin": 1,
+      "Di Capri Lemoncello": 1,
+      "Lychee Syrup": 1
+    },
+    "primary": true
+  },
+  "Melon Drama": {
+    "color": [
+      "Green",
+      "Black"
+    ],
+    "recipe": {
+      "Coconut Vodka": 1,
+      "Midori": 1
+    },
+    "primary": true
+  },
+  "Cherry Bakewell": {
+    "color": [
+      "White",
+      "Red"
+    ],
+    "recipe": {
+      "Gordon's Cherry Gin": 1,
+      "Dissarono Amaretto": 1
+    },
+    "primary": true
+  },
+  "Sea You Later": {
+    "color": [
+      "Blue"
+    ],
+    "recipe": {
+      "Gordon's Pink": 2,
+      "Blue Curacao": 2,
+      "Passionfruit Syrup": 1
+    },
+    "primary": true
   }
 }
