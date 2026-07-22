@@ -1,13 +1,13 @@
 {
   "SOTB": {
-    "primary": true,
     "color": [
       "yellow"
     ],
     "recipe": {
       "Smirnoff Red": 1,
       "Archers": 1
-    }
+    },
+    "primary": false
   },
   "Pornstar": {
     "color": [
@@ -32,7 +32,6 @@
     "primary": false
   },
   "Long Island": {
-    "primary": true,
     "color": [
       "black"
     ],
@@ -42,7 +41,8 @@
       "Captain Morgan’s White": 1,
       "Tequila": 1,
       "Triple Sec": 1
-    }
+    },
+    "primary": false
   },
   "Zombie": {
     "color": [
@@ -53,7 +53,7 @@
       "Captain Morgan’s White": 1,
       "Captain Morgan’s Dark": 1
     },
-    "primary": true
+    "primary": false
   },
   "Sangria": {
     "color": [
@@ -88,7 +88,6 @@
     }
   },
   "Watermelon Cooler": {
-    "primary": true,
     "color": [
       "red",
       "green"
@@ -97,7 +96,8 @@
       "Hendrick’s": 1,
       "Archers": 1,
       "Watermelon Syrup": 1
-    }
+    },
+    "primary": false
   },
   "Tequila Sunrise": {
     "primary": true,
@@ -130,7 +130,7 @@
       "Cherry Smirnoff": 1,
       "Blue Curacao": 1
     },
-    "primary": false
+    "primary": true
   },
   "Hot Honey Margarita": {
     "color": [
@@ -205,7 +205,7 @@
       "Reyka Vodka": 1,
       "Coconut Syrup": 1
     },
-    "primary": true
+    "primary": false
   },
   "Harvey Wallbanger": {
     "color": [
@@ -216,7 +216,7 @@
       "Sailor Jerry": 1,
       "Liquor 43": 2
     },
-    "primary": true
+    "primary": false
   },
   "Miami Peach": {
     "color": [
@@ -239,7 +239,7 @@
       "Di Capri Lemoncello": 1,
       "Lychee Syrup": 1
     },
-    "primary": true
+    "primary": false
   },
   "Melon Drama": {
     "color": [
@@ -250,7 +250,7 @@
       "Coconut Vodka": 1,
       "Midori": 1
     },
-    "primary": true
+    "primary": false
   },
   "Cherry Bakewell": {
     "color": [
@@ -261,7 +261,7 @@
       "Gordon's Cherry Gin": 1,
       "Dissarono Amaretto": 1
     },
-    "primary": true
+    "primary": false
   },
   "Sea You Later": {
     "color": [
@@ -271,6 +271,17 @@
       "Gordon's Pink": 2,
       "Blue Curacao": 2,
       "Passionfruit Syrup": 1
+    },
+    "primary": true
+  },
+  "Movie Night": {
+    "color": [
+      "red",
+      "blue"
+    ],
+    "recipe": {
+      "Smirnoff Raspberry Crush": 1,
+      "Blue Curacao": 1
     },
     "primary": true
   }
